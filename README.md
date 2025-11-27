@@ -5,7 +5,7 @@ The project uses **BeautifulSoup, Requests, NumPy, and Pandas** to collect, clea
 
 ---
 
-<img width="1344" height="768" alt="Airbnb_Web_Scraping" src="https://github.com/your-username/your-repo-name/blob/main/airbnb_web_scraping.png" />
+<img width="1344" height="768" alt="Airbnb_Web_Scraping" src="https://github.com/satyashubhamjha/Airbnb-website-Web-Scraping-/blob/main/Airbnb%20Scrapping.png" />
 
 ---
 
@@ -38,9 +38,9 @@ Perfect for students, analysts, and developers showcasing **web scraping + data 
 
 ## 📂 Project Files
 
-[![Excel](https://img.shields.io/badge/Airbnb_Listings_Dataset-Download-green?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://github.com/your-username/your-repo-name/blob/main/airbnb_listings_data.xlsx)
+[![Excel](https://img.shields.io/badge/Airbnb_Listings_Dataset-Download-green?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://github.com/satyashubhamjha/Airbnb-website-Web-Scraping-/blob/main/airbnb.csv)
 
-[![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-View_Analysis-orange?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/your-username/your-repo-name/blob/main/airbnb_web_scraping.ipynb)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-View_Analysis-orange?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/satyashubhamjha/Airbnb-website-Web-Scraping-/blob/main/Airbnb.ipynb)
 
 ---
 
